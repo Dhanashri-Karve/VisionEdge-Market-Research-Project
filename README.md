@@ -30,4 +30,4 @@ The analysis is based on the following tables:
 - Data Cleaning & Transformation – Power Query Editor.
 
 ## Screenshots
-
+- Preview - https://github.com/Dhanashri-Karve/VisionEdge-Market-Research-Project/blob/main/VisionEdge%20Market%20Research%20Preview%20Screenshot.png
